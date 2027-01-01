@@ -1,11 +1,11 @@
 module github.com/philyuchkoff/slozy-oss
 
-go 1.24.0
+go 1.25.0
 
 toolchain go1.27.3
 
 require (
-	golang.org/x/text v0.34.0
+	golang.org/x/text v0.39.0
 	golang.org/x/time v0.14.0
 	gopkg.in/yaml.v3 v3.0.1
 )
